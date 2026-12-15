@@ -1,0 +1,6 @@
+{
+  "name": "Simulasi 3D PABX Hibrida Bandara Sultan Hasanuddin (UPG)",
+  "description": "Simulasi arsitektur 3D interaktif Sistem PABX Hibrida Bandara Internasional Sultan Hasanuddin (UPG) yang memvisualisasikan jalur kabel, unit pusat server, jalur nirkabel, serta panggilan lintas-media secara real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
